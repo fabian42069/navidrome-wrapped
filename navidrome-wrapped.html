@@ -675,8 +675,13 @@ function slides(st){
   const L=[];const y=st.P.label;const C=v=>`var(--${v})`;
   const bgImg=url=>url?`<div class="bgart" style="background-image:url('${esc(url)}')"></div><div class="shade" style="background:linear-gradient(180deg,#24273acc,#181926ee)"></div>`:"";
   const wrap=(bg,fg,inner,extra="")=>`<div class="slide ${extra}" style="background:${bg};--fg:${fg}">${inner}</div>`;
-  const pool=st.allAlbums.slice(0,16);
-  const wall=(rows=2,cls="")=>{if(pool.length<3)return"";let h=`<div class="wall ${cls}">`;for(let r=0;r<rows;r++){const a=[...pool.slice(r*3),...pool.slice(0,r*3)];const cells=a.map(x=>artBox(albumImg(x,200),x.name)).join("");h+=`<div class="r ${r%2?"rev":""}">${cells}${cells}</div>`;}return h+"</div>";};
+  const pool=st.allAlbums.slice(0,24);
+  // Each row gets its own albums (row 1: 1st, 3rd, 5th…; row 2: 2nd, 4th, 6th…), so two rows never show the same covers.
+  // Only with very few albums do the rows share them.
+  const wall=(rows=2,cls="")=>{if(pool.length<3)return"";if(pool.length<rows*4)rows=1;let h=`<div class="wall ${cls}">`;
+    for(let r=0;r<rows;r++){let a=pool.filter((_,i)=>i%rows===r);while(a.length<8)a=a.concat(a);
+      const cells=a.map(x=>artBox(albumImg(x,200),x.name)).join("");h+=`<div class="r ${r%2?"rev":""}">${cells}${cells}</div>`;}
+    return h+"</div>";};
   const feat=(label,s,extra)=>`<div class="feat a d4">${artBox(songImg(s,300),s.album)}<div class="t"><i>${esc(label)}</i><b>${esc(s.title)}</b><small>${esc(s.artist)}${extra?" · "+extra:""}</small></div></div>`;
 
   // 1 intro
