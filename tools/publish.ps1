@@ -38,6 +38,8 @@ else {
   Invoke-RestMethod -Method Post -Headers $h -ContentType 'application/json' -Uri "$api/user/repos" -Body $body | Out-Null
   Write-Host "Created codeberg.org/$owner/$repo"
 }
+# New repositories on Codeberg start with releases switched off.
+Invoke-RestMethod -Method Patch -Headers $h -ContentType 'application/json' -Uri "$api/repos/$owner/$repo" -Body (@{ has_releases = $true } | ConvertTo-Json) | Out-Null
 
 # 2. code
 git -C $root push "https://codeberg.org/$owner/$repo.git" main --tags
