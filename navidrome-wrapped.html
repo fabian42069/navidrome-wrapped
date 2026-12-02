@@ -705,7 +705,7 @@ function slides(st){
      <div class="grow" style="display:flex;flex-direction:column;justify-content:center">
        <div class="mid a d1">${t("s_min1")}</div>
        <div class="big a d2" data-count="${Math.round(st.totalMin)}">0</div>
-       <div class="mid a d2">${t("s_min2")}</div>
+       <div class="mid a d2" style="margin-top:.35em">${t("s_min2")}</div>
        <p class="sm a d4" style="margin-top:18px;font-weight:700">${t("s_minDays",{d:days.toLocaleString(lang==="nl"?"nl-NL":"en-US",{maximumFractionDigits:1})})} ${t("s_minAvg",{m:fmt(st.totalMin/spanDays)})}</p>
        ${st.busiest?`<p class="sm a d5" style="margin-top:8px">${t("s_busy",{d:fmtDate(st.busiest.ts),m:fmt(st.busiest.min)})}</p>`:""}
        <div class="stats a d5">
