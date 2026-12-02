@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="crust">#181926</color>
+    <color name="mauve">#C6A0F6</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/crust</item>
+        <item name="android:statusBarColor">@color/crust</item>
+        <item name="android:navigationBarColor">@color/crust</item>
+        <item name="android:colorAccent">@color/mauve</item>
+    </style>
+</resources>

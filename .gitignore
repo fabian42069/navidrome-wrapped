@@ -1,0 +1,23 @@
+# Android / Gradle build output
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/local.properties
+# copied from navidrome-wrapped.html on every build
+android/app/src/main/assets/index.html
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local settings and signing
+.claude/
+*.jks
+*.keystore
+
+# APKs belong to a release, not in the repository
+*.apk
+# the web version that is uploaded to Codeberg Pages
+site/
