@@ -20,6 +20,21 @@ Log in with your Navidrome account, pick the libraries you want, and tap through
 
 With album covers and artist photos from your own server, in English or Dutch.
 
+<p>
+  <img src="docs/screenshots/01-setup.jpg" alt="Choose your libraries" width="200">
+  <img src="docs/screenshots/02-intro.jpg" alt="Intro" width="200">
+  <img src="docs/screenshots/03-minutes.jpg" alt="Minutes listened" width="200">
+  <img src="docs/screenshots/04-genres.jpg" alt="Top genres" width="200">
+  <img src="docs/screenshots/05-listening-age.jpg" alt="Listening age" width="200">
+  <img src="docs/screenshots/06-top-artist.jpg" alt="Top artist" width="200">
+  <img src="docs/screenshots/07-top-artists.jpg" alt="Top 5 artists" width="200">
+  <img src="docs/screenshots/08-top-songs.jpg" alt="Top 5 songs" width="200">
+  <img src="docs/screenshots/09-top-albums.jpg" alt="Top 5 albums" width="200">
+  <img src="docs/screenshots/10-summary.jpg" alt="Summary" width="200">
+</p>
+
+*Screenshots made with test data: the artists, songs and covers are made up.*
+
 **Exact or estimated.** Navidrome only remembers how often a song was played, not when. So without extra help, this year's Wrapped counts every play of the songs you played this year. Each time you make a Wrapped, a snapshot is saved on your device, so next year's Wrapped is exact. If you send your plays to [ListenBrainz](https://listenbrainz.org/) (Navidrome can do this for you), you can use that instead: it is exact right away and adds your first song of the year, your year month by month, and your listening habits.
 
 **Privacy.** Your password is only used to talk to your own server. It is never stored or sent anywhere else. Nothing is tracked.
